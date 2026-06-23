@@ -44,10 +44,10 @@ const Footer = () => {
             rewards you with greenery and serenity.
           </p>
 
-          <div className="flex justify-center gap-4 mt-4">
-            <i className="ri-instagram-line text-xl"></i>
-            <i className="ri-facebook-fill text-xl"></i>
-            <i className="ri-youtube-fill text-xl"></i>
+          <div className="flex justify-center md:justify-start gap-4 mt-4">
+            <i className="ri-instagram-line text-xl hover:text-orange-400 transition-colors cursor-pointer"></i>
+            <i className="ri-facebook-fill text-xl hover:text-orange-400 transition-colors cursor-pointer"></i>
+            <i className="ri-youtube-fill text-xl hover:text-orange-400 transition-colors cursor-pointer"></i>
           </div>
         </div>
 

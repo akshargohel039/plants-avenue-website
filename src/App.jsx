@@ -4,7 +4,7 @@ import PlantsShowcase from './Pages/PlantsShowcase'
 import AboutPage from './Pages/AboutPage';
 import 'remixicon/fonts/remixicon.css';
 import Footer from './components/Footer';
-import Cta from './components/CTA';
+import Cta from './components/Cta';
 
 const App = () => {
   return (
